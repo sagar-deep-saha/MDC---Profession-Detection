@@ -1,0 +1,23 @@
+#!/bin/bash
+# Quick Start Guide for MDC Face Detection Project
+
+echo "=== MDC Face Detection & Classification - Quick Start ==="
+echo ""
+echo "Step 1: Prepare your training data"
+echo "  - Place face images in data/training_images/<category>/"
+echo "  - Categories: Engineer, Chef, Doctor, Artist, Athlete, Other"
+echo "  - Aim for 20+ images per category for better accuracy"
+echo ""
+echo "Step 2: Train the model"
+echo "  python main.py train"
+echo ""
+echo "Step 3: Test with images"
+echo "  python main.py image --input path/to/image.jpg --output result.jpg"
+echo ""
+echo "Step 4: Process videos"
+echo "  python main.py video --input path/to/video.mp4 --output result.mp4"
+echo ""
+echo "Step 5: Use webcam"
+echo "  python main.py webcam --duration 60"
+echo ""
+echo "For more details, see README.md"
